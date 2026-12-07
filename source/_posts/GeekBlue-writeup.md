@@ -26,7 +26,7 @@ excerpt: 与极客蓝相关的解谜 WRITEUP。部分内容需要使用密码访
 
 <img src="self-solve.webp" style="zoom:100%;" alt="Fig. 仅靠网络搜索“完成”极客蓝解谜的某人。现已被踢出密群。"/>
 
-尽管似乎没有详细的规则进行限定，但为了更好的解谜体验、以及照顾其他已完成解谜的人的体验，本文档整理人 @lactobionicAcid 强烈推荐：**在完成解谜前，不查阅本文章、其他博客的类似文章，或在网上搜索最终答案**，且尽量避免使用 AI 辅助解谜或查找答案。
+尽管似乎没有详细的规则进行限制，但为了更好的解谜体验、以及照顾其他已完成解谜的人的体验，本文档整理人 @lactobionicAcid 强烈建议：**在完成解谜前，不查阅本文章、其他博客的类似文章，或在网上搜索最终答案**，且尽量避免使用 AI 辅助解谜或查找答案。
 
 ## 密码
 
@@ -129,4 +129,3 @@ https://pan.baidu.com/s/1PErfXH-5T1SfhNqmo1rKfQ&pwd=v4fh
 ## 参考文献
 
 - https://github.com/Meloong-Git/PCL/discussions/3386
-- https://blog.creeperspy.top/posts/jikelan/
